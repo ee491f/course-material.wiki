@@ -5,6 +5,7 @@
 [Git Exercise](https://github.com/ee491f/course-material/wiki/Git-Exercise)  
 [Get Comfortable with Docker-Compose](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Docker-Compose)  
 [Docker-Compose Exercise](https://github.com/ee491f/course-material/wiki/Docker-Compose-Exercise)  
-[Understand Frontend](https://github.com/ee491f/course-material/wiki/Understand-Frontend)
+[Understand Frontend](https://github.com/ee491f/course-material/wiki/Understand-Frontend)  
+[Get Comfortable with HTML](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-HTML)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
