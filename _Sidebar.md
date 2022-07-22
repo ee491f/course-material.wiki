@@ -3,6 +3,7 @@
 [Set Up Development Machine](https://github.com/ee491f/course-material/wiki/Set-Up-Development-Machine)  
 [Get Comfortable with Git](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Git)
 [Git Exercise](https://github.com/ee491f/course-material/wiki/Git-Exercise)  
-[Get Comfortable with Docker-Compose](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Docker-Compose)   
+[Get Comfortable with Docker-Compose](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Docker-Compose)  
+[Docker-Compose Exercise](https://github.com/ee491f/course-material/wiki/Docker-Compose-Exercise)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
