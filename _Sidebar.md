@@ -12,7 +12,7 @@
 [CSS Exercise](https://github.com/ee491f/course-material/wiki/CSS-Exercise)  
 [Get Comfortable with JavaScript](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-JavaScript)  
 [JavaScript with jQuery Exercise](https://github.com/ee491f/course-material/wiki/JavaScript-with-jQuery-Exercise)  
-[JavaScript with Bootstrap Exercise](https://github.com/ee491f/course-material/wiki/JavaScript-with-Bootstrap-Exercise)
+[JavaScript with Bootstrap Exercise](https://github.com/ee491f/course-material/wiki/JavaScript-with-Bootstrap-Exercise)  
 [Understand Backend](https://github.com/ee491f/course-material/wiki/Understand-Backend)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
