@@ -10,6 +10,7 @@
 [HTML Exercise](https://github.com/ee491f/course-material/wiki/HTML-Exercise)  
 [Get Comfortable with CSS](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-CSS)  
 [CSS Exercise](https://github.com/ee491f/course-material/wiki/CSS-Exercise)  
+[Get Comfortable with JavaScript](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-JavaScript)  
 [JavaScript with jQuery Exercise](https://github.com/ee491f/course-material/wiki/JavaScript-with-jQuery-Exercise)  
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
