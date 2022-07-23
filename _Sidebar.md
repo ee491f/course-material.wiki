@@ -18,7 +18,7 @@
 [Get Comfortable with Django](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Django)  
 [Update Existing Django Application Exercise](https://github.com/ee491f/course-material/wiki/Update-Existing-Django-Application-Exercise)  
 [New Django Application Exercise](https://github.com/ee491f/course-material/wiki/New-Django-Application-Exercise)  
-[Get Comfortable with PostgreSQL](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-PostgreSQL)
+[Get Comfortable with PostgreSQL](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-PostgreSQL)  
 [Django Application with Data Searching/Querying/Filtering Exercise](https://github.com/ee491f/course-material/wiki/Django-Application-with-Data-Searching-Querying-Filtering-Exercise)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
