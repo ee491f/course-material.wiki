@@ -20,6 +20,7 @@
 [New Django Application Exercise](https://github.com/ee491f/course-material/wiki/New-Django-Application-Exercise)  
 [Get Comfortable with PostgreSQL](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-PostgreSQL)  
 [Django Application with Data Searching/Querying/Filtering Exercise](https://github.com/ee491f/course-material/wiki/Django-Application-with-Data-Searching-Querying-Filtering-Exercise)  
-[Get Comfortable with Heroku](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Heroku)
+[Get Comfortable with Heroku](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Heroku)  
+[Heroku Exercise](https://github.com/ee491f/course-material/wiki/Heroku-Exercise)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
