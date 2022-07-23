@@ -14,6 +14,7 @@
 [JavaScript with jQuery Exercise](https://github.com/ee491f/course-material/wiki/JavaScript-with-jQuery-Exercise)  
 [JavaScript with Bootstrap Exercise](https://github.com/ee491f/course-material/wiki/JavaScript-with-Bootstrap-Exercise)  
 [Understand Backend](https://github.com/ee491f/course-material/wiki/Understand-Backend)  
-[Get Comfortable with Python](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Python)
+[Get Comfortable with Python](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Python)  
+[Get Comfortable with Django](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Django)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
