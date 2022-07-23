@@ -8,6 +8,7 @@
 [Understand Frontend](https://github.com/ee491f/course-material/wiki/Understand-Frontend)  
 [Get Comfortable with HTML](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-HTML)  
 [HTML Exercise](https://github.com/ee491f/course-material/wiki/HTML-Exercise)  
-[Get Comfortable with CSS](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-CSS)
+[Get Comfortable with CSS](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-CSS)  
+[CSS Exercise](https://github.com/ee491f/course-material/wiki/CSS-Exercise)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
