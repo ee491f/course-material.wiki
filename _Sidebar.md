@@ -16,6 +16,7 @@
 [Understand Backend](https://github.com/ee491f/course-material/wiki/Understand-Backend)  
 [Get Comfortable with Python](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Python)  
 [Get Comfortable with Django](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Django)  
-[Update Existing Django Application Exercise](https://github.com/ee491f/course-material/wiki/Update-Existing-Django-Application-Exercise)
+[Update Existing Django Application Exercise](https://github.com/ee491f/course-material/wiki/Update-Existing-Django-Application-Exercise)  
+[New Django Application Exercise](https://github.com/ee491f/course-material/wiki/New-Django-Application-Exercise)
 
 The EE491F [course website](https://ee491f.github.io/course-material/) is at: https://ee491f.github.io/course-material/
