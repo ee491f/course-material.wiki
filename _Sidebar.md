@@ -1,4 +1,4 @@
-[Home](https://github.com/ee491f/course-material/wiki)
+[Home:Assignments](https://github.com/ee491f/course-material/wiki)
 
 1. [Sign Up for Accounts](https://github.com/ee491f/course-material/wiki/Sign-Up-for-Accounts)  
 1. [Understand Class Structure](https://github.com/ee491f/course-material/wiki/Understand-Class-Structure)  
