@@ -5,7 +5,7 @@
 1. [Git Exercise](https://github.com/ee491f/course-material/wiki/Git-Exercise)  
 1. [Get Comfortable with Docker-Compose](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-Docker-Compose)  
 1. [Docker-Compose Exercise](https://github.com/ee491f/course-material/wiki/Docker-Compose-Exercise)  
-1. [Understand Frontend](https://github.com/ee491f/course-material/wiki/Understand-Application)  
+1. [Understand Application](https://github.com/ee491f/course-material/wiki/Understand-Application)  
 1. [Understand Frontend](https://github.com/ee491f/course-material/wiki/Understand-Frontend)  
 1. [Get Comfortable with HTML](https://github.com/ee491f/course-material/wiki/Get-Comfortable-with-HTML)  
 1. [HTML Exercise](https://github.com/ee491f/course-material/wiki/HTML-Exercise)  
