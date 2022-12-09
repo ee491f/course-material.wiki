@@ -9,6 +9,15 @@ Acceptance Criteria
   - Bootstrap will automatically make your `NavBar` response, meaning (https://getbootstrap.com/docs/5.2/components/navbar/#responsive-behaviors):
     - the `NavBar` will expand horizontally on large screens
     - the `NavBar` will expand vertically on small screens
+    - https://user-images.githubusercontent.com/5201803/206782566-a1570a36-fd97-4e32-b930-8fc4f2b6767b.mp4
+
+<video src='https://user-images.githubusercontent.com/5201803/206782566-a1570a36-fd97-4e32-b930-8fc4f2b6767b.mp4'/>
+
+<figure class="video_container">
+  <video controls="true" allowfullscreen="true">
+    <source src="https://user-images.githubusercontent.com/5201803/206782566-a1570a36-fd97-4e32-b930-8fc4f2b6767b.mp4" type="video/mp4">
+  </video>
+</figure>
 
 - Style some elements on your page using Bootstrap's Borders: https://getbootstrap.com/docs/5.2/utilities/borders/
     - <img width="521" alt="Images with Borders" src="https://user-images.githubusercontent.com/5201803/206780449-34cffbc4-c62d-4ad7-bd46-32bb65806ecb.png">
